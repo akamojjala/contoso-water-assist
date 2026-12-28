@@ -1,0 +1,5 @@
+# One line ending everywhere, so shell scripts and Dockerfiles work in Linux containers.
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.woff2 binary

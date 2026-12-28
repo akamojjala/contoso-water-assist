@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+artifacts/
+dist/
+coverage/
+src/ContosoWater.Web/wwwroot/
+TestResults/
+
+# Tools and editors
+.vs/
+.idea/
+*.user
+*.suo
+node_modules/
+
+# Local settings and secrets: never commit these
+.env
+.env.*
+appsettings.Local.json
+*.pfx
+*.pem
+.deploy/
