@@ -1,2 +1,22 @@
 <Solution>
+  <Folder Name="/.github/">
+    <File Path="pull_request_template.md" />
+  </Folder>
+  <Folder Name="/docs/">
+    <File Path="architecture.md" />
+  </Folder>
+  <Folder Name="/docs/adr/">
+    <File Path="0001-clean-architecture-without-a-mediator.md" />
+    <File Path="0002-dotnet-10-lts.md" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+    <File Path="nuget.config" />
+    <File Path="README.md" />
+  </Folder>
 </Solution>
